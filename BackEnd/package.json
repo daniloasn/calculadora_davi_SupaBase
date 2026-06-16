@@ -1,0 +1,20 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "- `routes/`: define as URLs da API - `controllers/`: recebe requisições e chama os serviços - `services/`: contém a regra de negócio - `repositories/`: faz as consultas SQL - `utils/`: funções auxiliares,cálculo com MathJS - `db.js`: conexão com o Supabase",
+  "main": "db.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "fastify": "^5.8.5",
+    "mathjs": "^15.2.0",
+    "pg": "^8.21.0"
+  }
+}
